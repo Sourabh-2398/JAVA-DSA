@@ -1,0 +1,23 @@
+# Build output
+target/
+bin/
+out/
+build/
+*.class
+
+# IDE files (IntelliJ, Eclipse, VS Code)
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.factorypath
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local databases and logs
+data/
+*.log

@@ -1,9 +1,5 @@
-/**
- * 
- */
+/** */
 /**
  * @author admin
- *
  */
-module Arrays {
-}
+module Arrays {}
